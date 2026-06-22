@@ -1,0 +1,11 @@
+name,gender,race_ethnicity,parental_level_of_education,lunch,test_preparation_course,math_score,reading_score,writing_score
+Ava,Female,African American,mother bachelor's degree,standard,none,72,72,74
+Noah,Male,Hispanic,mother some college,standard,completed,91,91,89
+Emma,Female,Caucasian,mother bachelor's degree,standard,none,74,74,79
+Liam,Male,Caucasian,father bachelor's degree,standard,none,58,58,56
+Olivia,Female,Asian,mother bachelor's degree,standard,none,66,66,68
+Sophia,Female,African American,mother some college,standard,completed,94,94,92
+Jake,Male,Hispanic,father high school,standard,none,65,65,64
+Mia,Female,Caucasian,mother bachelor's degree,standard,none,61,61,64
+Charlie,Male,Asian,father some college,standard,none,65,65,66
+Amelia,Female,Caucasian,mother bachelor's degree,standard,completed,77,77,75
